@@ -53,7 +53,7 @@
 
 | 项目 | 方向 | 仓库 |
 |---|---|---|
-| BERT 检索式聊天机器人 | NLP / 大模型应用 | [bert-retrieval-chatbot](https://github.com/xiao816yang/bert-retrieval-chatbot) |
+| BERT 检索式聊天机器人 | NLP / 大模型应用 | [Retrieval-based-Chatbot](https://github.com/xiao816yang/Retrieval-based-Chatbot) |
 | MFCC + PCA 音频特征分析 | 音频 / 信号处理 | [audio-mfcc-pca-analysis](https://github.com/xiao816yang/audio-mfcc-pca-analysis) |
 
 ---
