@@ -70,6 +70,6 @@
 
 ## 📫 Contact
 
-GitHub: [github.com/xiao816yang](https://github.com/xiao816yang)
+Email: xiaoyangxu816@qq.com
 
 WeChat: xiaoyangxu0816
