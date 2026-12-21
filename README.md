@@ -10,7 +10,7 @@
 
 ### 1. 信用卡欺诈检测与不平衡分类对比
 
-**2026.10-11｜Python / scikit-learn / XGBoost / pandas / Matplotlib**
+**2026.09-10｜Python / scikit-learn / XGBoost / pandas / Matplotlib**
 [▶ 查看仓库（含实验代码与原版实验报告）](https://github.com/xiao816yang/credit-card-fraud-detection)
 
 面向极端不平衡场景的完整建模与评估流程，重点是"评估口径的选择"而不只是跑通模型。
@@ -23,7 +23,7 @@
 
 ### 2. 基于 PyTorch 的图像与文本双任务分类
 
-**2026.11-12｜Python / PyTorch / torchvision / Matplotlib**
+**2026.10-11｜Python / PyTorch / torchvision / Matplotlib**
 [▶ 查看仓库（含完整源码）](https://github.com/xiao816yang/Image-Text-Dual-Classification)
 
 一个项目覆盖图像与文本两个方向，附完整的模型选型论证与实验分析。
@@ -36,7 +36,7 @@
 
 ### 3. 《轨迹》— 面向轮椅舞者的人机交互共演系统
 
-**独立开发｜2026.09–10｜Python / NumPy / Pillow / FFmpeg**
+**独立开发｜2026.09–11｜Python / NumPy / Pillow / FFmpeg**
 [▶ 查看仓库（含演示视频、设计说明书、完整源码）](https://github.com/xiao816yang/trajectory)
 
 ![轨迹演示](https://raw.githubusercontent.com/xiao816yang/trajectory/main/assets/slide1.png)
