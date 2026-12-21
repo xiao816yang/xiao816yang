@@ -24,7 +24,7 @@
 ### 2. 基于 PyTorch 的图像与文本双任务分类
 
 **2026.11-12｜Python / PyTorch / torchvision / Matplotlib**
-[▶ 查看仓库（含完整源码）](https://github.com/xiao816yang/deep-learning-classification)
+[▶ 查看仓库（含完整源码）](https://github.com/xiao816yang/Image-Text-Dual-Classification)
 
 一个项目覆盖图像与文本两个方向，附完整的模型选型论证与实验分析。
 
